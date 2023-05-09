@@ -18,7 +18,8 @@
 
 4. Разработка интерфейса для работы с картой
 
-   ![](image.png){width=70%}![](photo_2023-02-19_14-40-41.jpg){width=70%}
+   ![image](https://user-images.githubusercontent.com/33928886/237061722-fb96ad1c-d5f1-4078-af6c-f3c304e2515c.png)
+![photo_2023-02-19_14-40-41](https://user-images.githubusercontent.com/33928886/237061727-64d70071-d63b-4850-b522-c42cc1296948.jpg)
 
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*минимальный интерфейс*
 
@@ -29,9 +30,6 @@
 ## 2)Хранение с помощью БД SQLite, объекты - ракеты, самолеты, зрк, пули
 
 Задача под собой подразумевает:
-![image](https://user-images.githubusercontent.com/33928886/237061722-fb96ad1c-d5f1-4078-af6c-f3c304e2515c.png)
-![photo_2023-02-19_14-40-41](https://user-images.githubusercontent.com/33928886/237061727-64d70071-d63b-4850-b522-c42cc1296948.jpg)
-
 
 1. Изучение требований к хранению ТТХ
 2. Разработка схемы базы данных
